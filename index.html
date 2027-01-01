@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="en-AU" dir="ltr">
 <head>
-<!-- © 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission. -->
+<!-- © 2026–2027 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission. -->
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<!-- xgo content security policy standard (1 Jan 2027): only this package's own files may load or receive form data; no plugins, no third-party scripts, base URL pinned. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src 'self'; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
 <title>Coastal Legends — Original Coastal City Game</title>
-<meta name="description" content="Coastal Legends — Original Coastal City Game by Xgo (Australia) — original, realistic and professional with honest demo/starter limits. Ask-first, permission-only on GitHub; only moelzy merges.">
+<meta name="description" content="Coastal Legends — Original Coastal City Game by Xgo (Australia) — original, realistic and professional with honest demo/starter limits.">
 <meta property="og:title" content="Coastal Legends — Original Coastal City Game">
+<meta property="og:site_name" content="Xgo Australia">
+<meta name="application-name" content="Coastal Legends — Original Coastal City Game">
 <meta property="og:description" content="Coastal Legends — Original Coastal City Game by Xgo (Australia) — original, realistic and professional with honest demo/starter limits. Ask-first, permission-only on GitHub; only moelzy merges.">
 <meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#070d18">
 <style>
   *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
@@ -52,8 +56,48 @@
   kbd{background:#22384e;border-radius:4px;padding:1px 5px;font-size:11px}
 
 @media print{body{background:#fff!important;color:#000!important}nav,button,.no-print{display:none!important}a{color:#000!important;text-decoration:underline}*{box-shadow:none!important;text-shadow:none!important}img,canvas,svg{max-width:100%!important}}
-.xgo-footer{margin:2rem auto 5.5rem;max-width:72rem;padding:1rem;text-align:center;font-size:.85rem;line-height:1.5;opacity:.85}</style>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23070d18%27/%3E%3Ccircle%20cx%3D%2732%27%20cy%3D%2732%27%20r%3D%2726%27%20fill%3D%27none%27%20stroke%3D%27%2322d3ee%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2742%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2730%27%20font-weight%3D%27bold%27%20fill%3D%27%23facc15%27%20text-anchor%3D%27middle%27%3EX%3C/text%3E%3C/svg%3E">
+.xgo-footer{margin:2rem auto 5.5rem;max-width:72rem;padding:1rem;text-align:center;font-size:.85rem;line-height:1.5;opacity:.85}
+/* Xgo phone tap: no double-tap-zoom delay on controls; pinch zoom still works */
+button,a,input,select,textarea,summary,label,[role="button"]{touch-action:manipulation}
+input,select,textarea,progress,meter{accent-color:#38bdf8;caret-color:#38bdf8}
+/* Xgo phone scroll: no pull-to-refresh reload losing game/form state; no grey tap flash */
+html,body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent}
+
+::selection{background:#f5c542;color:#111827}
+@media (prefers-contrast:more){a{text-decoration:underline}:focus-visible{outline:3px solid currentColor;outline-offset:2px}}
+
+/* xgo colour-scheme standard (31 Dec 2026): native controls (date pickers, select menus, check boxes, scrollbars) match this page's declared dark scheme instead of rendering bright on a dark screen; older browsers ignore it */
+:root{color-scheme:dark}
+
+/* xgo print page-break standard (31 Dec 2026): printed plans keep cards, checklist items, table rows and pictures whole, headings stay with their text, and no single line is stranded at a page edge; deliberate print styles still win, older browsers ignore it */
+@media print{:where(figure,tr,li,fieldset,details,.card){break-inside:avoid}:where(h1,h2,h3,h4,h5,h6){break-after:avoid}:where(p,li){orphans:3;widows:3}thead{display:table-header-group}}
+
+/* xgo scrollbar-gutter standard (31 Dec 2026): reserve the scrollbar gutter so content does not jump sideways when a page grows past one screen; deliberate styles still win, older browsers ignore it */
+:where(html){scrollbar-gutter:stable}
+
+/* xgo link underline standard (31 Dec 2026): lift link underlines clear of descenders (g, y, p) and skip ink where the line would cross letterforms; deliberate link styles still win, older browsers ignore it */
+:where(a){text-underline-offset:.18em;text-decoration-thickness:from-font;text-decoration-skip-ink:auto}
+
+/* xgo range slider height standard (31 Dec 2026): sliders get a full 44px drag height like every other control; native thumb, track and accent colour stay, deliberate slider heights still win */
+:where(input[type="range"]){height:44px;box-sizing:border-box}
+
+/* xgo checkbox radio size standard (31 Dec 2026): checkboxes and radio dots get a clear 22px size so they are easy to see and tap on a phone; native accent colour stays, deliberate package sizes still win */
+:where(input[type="checkbox"],input[type="radio"]){width:22px;height:22px;flex:none}
+
+/* xgo media fit standard (31 Dec 2026): pictures, diagrams, videos and embedded frames never grow wider than their container on a phone, and pictures/videos keep their shape; deliberate package sizes still win */
+:where(img,svg,video,iframe){max-width:100%}
+:where(img,video){height:auto}
+
+/* xgo figure margin standard (31 Dec 2026): pictures and diagrams use the full card width on a phone instead of the browser default 40px side margins; a package's own figure margin still wins */
+:where(figure){box-sizing:border-box;max-width:100%;margin-inline:0}
+
+/* xgo scroll-padding standard (31 Dec 2026): section links and keyboard focus land clear of the fixed navigation bars instead of underneath them */
+html{scroll-padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+
+/* xgo field focus standard (1 Jan 2027) */
+label:has(+input:focus),label:has(+select:focus),label:has(+textarea:focus),label:focus-within{outline:2px solid currentColor;outline-offset:3px;border-radius:6px}
+</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23070d18%27/%3E%3Ccircle%20cx%3D%2732%27%20cy%3D%2732%27%20r%3D%2726%27%20fill%3D%27none%27%20stroke%3D%27%2322d3ee%27%20stroke-width%3D%273%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2742%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2730%27%20font-weight%3D%27bold%27%20fill%3D%27%23facc15%27%20text-anchor%3D%27middle%27%3EX%3C/text%3E%3C/svg%3E"><link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
 <style data-xgo-a11y="v1">/* Xgo accessibility v1: visible keyboard focus + reduced motion + no-JS notice */
 :focus-visible{outline:3px solid #38bdf8;outline-offset:2px}
 .xgo-noscript{display:block;max-width:720px;margin:16px auto;padding:14px 18px;border:2px solid #facc15;border-radius:12px;background:#111827;color:#f9fafb;font:16px/1.5 Arial,Helvetica,sans-serif}
@@ -62,29 +106,53 @@
 <style>.xgo-skip{position:absolute;left:-9999px;top:0;background:#070d18;color:#fff;padding:10px 16px;z-index:9999;border-radius:0 0 8px 0}.xgo-skip:focus{left:0;outline:3px solid #38bdf8;outline-offset:2px}</style>
 <meta name="author" content="Xgo">
 <meta name="robots" content="index,follow">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="Coastal">
+<link rel="manifest" href="manifest.webmanifest">
 <meta name="format-detection" content="telephone=no">
-<meta property="og:locale" content="en_AU"><meta name="twitter:title" content="Coastal Legends — Original Coastal City Game"><meta name="twitter:description" content="Coastal Legends — Original Coastal City Game by Xgo (Australia) — original, realistic and professional with honest demo/starter limits. Ask-first, permission-only on GitHub; only moelzy merges."><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:locale" content="en_AU"><meta property="og:image" content="hero.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1080"><meta property="og:image:height" content="1080"><meta property="og:image:alt" content="AI-generated realistic cover picture for Coastal Legends — Original Coastal City Game — not a photograph"><meta name="twitter:title" content="Coastal Legends — Original Coastal City Game"><meta name="twitter:description" content="Coastal Legends — Original Coastal City Game by Xgo (Australia) — original, realistic and professional with honest demo/starter limits. Ask-first, permission-only on GitHub; only moelzy merges."><meta name="twitter:image" content="hero.jpg"><meta name="twitter:image:alt" content="AI-generated realistic cover picture for Coastal Legends — Original Coastal City Game — not a photograph"><meta name="referrer" content="strict-origin-when-cross-origin">
+<script data-xgo-resilience-guard>/* Xgo resilience guard: canvas/matchMedia/scrollIntoView may be unavailable in some browsers; keep the rest of the demo working (honest fallback text is on the canvas). */(function(){try{if(!window.matchMedia)window.matchMedia=function(){return{matches:false,media:'',addEventListener:function(){},removeEventListener:function(){},addListener:function(){},removeListener:function(){}}};if(window.Element&&!Element.prototype.scrollIntoView)Element.prototype.scrollIntoView=function(){};var P=window.HTMLCanvasElement&&HTMLCanvasElement.prototype;if(P&&P.getContext&&!P.__xgoGuarded){var orig=P.getContext;P.__xgoGuarded=true;P.getContext=function(){var ctx=null;try{ctx=orig.apply(this,arguments)}catch(e){}if(ctx)return ctx;function grad(){return{addColorStop:function(){}}}var stub={canvas:this,measureText:function(){return{width:0}},getImageData:function(x,y,w,h){return{width:w||0,height:h||0,data:new Uint8ClampedArray(Math.max(0,(w||0)*(h||0)*4))}},createLinearGradient:grad,createRadialGradient:grad,createConicGradient:grad,createPattern:function(){return null},getLineDash:function(){return[]},isPointInPath:function(){return false}};if(window.Proxy)return new Proxy(stub,{get:function(t,k){if(k in t)return t[k];return function(){return undefined}},set:function(t,k,v){t[k]=v;return true}});return stub}}}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Coastal Legends — Original Coastal City Game", "description": "Coastal Legends — Original Coastal City Game by Xgo (Australia) — original, realistic and professional with honest demo/starter limits. Ask-first, permission-only on GitHub; only moelzy merges.", "inLanguage": "en-AU", "operatingSystem": "Any (web browser)", "browserRequirements": "Requires JavaScript", "author": {"@type": "Organization", "name": "Xgo Australia"}}</script>
+
+<style id="coastal-front-2027">
+.xgo-rail,.xgo-footer,#xgo-specs{display:none!important}
+#startScreen{background:linear-gradient(180deg,rgba(4,12,24,.25),rgba(4,12,24,.88) 78%),url('hero.jpg') center/cover no-repeat!important;justify-content:flex-end!important;padding:18px 16px calc(20px + env(safe-area-inset-bottom))!important;overflow-y:auto}
+#startScreen .xgo-realistic-v4,#startScreen #xgo-subscribe,#startScreen #missionList,#startScreen>p{display:none!important}
+#startScreen h1{font-size:clamp(30px,9vw,54px)!important;letter-spacing:3px;margin-bottom:4px}
+.cl-sub{color:#eaf6ff;font-weight:700;text-shadow:0 2px 8px #000;margin-bottom:14px;font-size:14px}
+.cl-menu{display:flex;flex-direction:column;gap:9px;width:min(340px,92vw)}
+.cl-menu button,.cl-back{padding:13px 16px;border-radius:12px;border:1px solid rgba(255,210,63,.75);background:rgba(5,18,34,.82);color:#fff;font-weight:800;font-size:16px;cursor:pointer;text-align:left}
+.cl-menu button:first-child{background:#ffd23f;color:#1a1200;text-align:center;font-size:18px}
+.cl-page{position:absolute;inset:0;z-index:20;background:rgba(5,14,26,.97);overflow-y:auto;padding:20px 16px calc(24px + env(safe-area-inset-bottom));display:none;text-align:left}
+.cl-page.open{display:block}
+.cl-page h2{color:#ffd23f;margin:6px 0 12px;font-size:26px}
+.cl-page p,.cl-page li{line-height:1.55;color:#eaf6ff;margin:8px 0}
+.cl-page ul{padding-left:20px}
+.cl-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15);color:#fff;font-weight:700}
+.cl-row button{padding:9px 14px;border-radius:999px;border:1px solid #ffd23f;background:transparent;color:#ffd23f;font-weight:800;min-width:76px}
+.cl-page #xgo-subscribe,.cl-page #xgo-specs{display:block!important;margin:14px 0!important;max-width:100%!important}
+body.cl-big .btn{transform:scale(1.18)}
+@media(orientation:landscape){#startScreen{justify-content:center!important}.cl-menu{display:grid;grid-template-columns:1fr 1fr;width:min(620px,94vw)}.cl-menu button:first-child{grid-column:1/-1}}
+</style>
 </head>
 <body id="top">
 <a class="xgo-skip" href="#wrap">Skip to main content</a>
 
 <noscript><p class="xgo-noscript"><strong>JavaScript is off.</strong> This original Xgo package is an honest demo/starter and needs JavaScript for its interactive tools. Turn JavaScript on to use it, or read the README in the package for what it does and its limits. Nothing here needs your password, and no real money moves inside the demo.</p></noscript>
-<div id="wrap" role="main">
-  <canvas id="game" role="img" aria-label="Coastal Legends demo game canvas"></canvas>
+<main id="wrap" tabindex="-1">
+  <canvas id="game" role="img" aria-label="Coastal Legends demo game canvas">Your browser does not support canvas, so this visual cannot be shown: Coastal Legends demo game canvas. The rest of this Xgo demo still works — try a current browser to see it.</canvas>
 
   <div id="hud">
     <div id="hudLeft">
       <div class="barRow"><label>HEALTH</label><div class="bar"><i id="healthFill"></i></div></div>
       <div class="barRow"><label>ARMOR</label><div class="bar"><i id="armorFill"></i></div></div>
-      <div id="stars" aria-label="Wanted level">☆☆☆☆☆</div>
+      <div id="stars" role="group" aria-label="Wanted level">☆☆☆☆☆</div>
       <div id="stats">🔫 <span id="weaponIcon">Pistol</span> &nbsp;Ammo <span id="ammo">12/∞</span> &nbsp;💰 $<span id="money">0</span></div>
       <div id="objective">Objective: —</div>
     </div>
-    <canvas id="minimap" width="110" height="110" aria-label="Minimap"></canvas>
+    <canvas id="minimap" width="110" height="110" role="img" aria-label="Minimap">Your browser does not support canvas, so this visual cannot be shown: Minimap. The rest of this Xgo demo still works — try a current browser to see it.</canvas>
   </div>
 
   <div id="toast" role="status" aria-live="polite"></div>
@@ -107,7 +175,7 @@
 
 <section id="xgo-subscribe" aria-label="Subscribe with Stripe or PayPal" style="max-width:960px;margin:14px auto;padding:14px 16px;border:1px solid rgba(255,201,71,.55);border-radius:16px;background:rgba(10,22,40,.88);color:#eef6ff;text-align:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-sizing:border-box">
 <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
-<a href="https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00" target="_blank" rel="noopener noreferrer" data-xgo-payment-provider="stripe" title="Subscribe safely on Stripe — A$20/month" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#635bff;color:#fff;font-weight:800;cursor:pointer;opacity:1;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;box-sizing:border-box">💳 Subscribe with Stripe — A$20/month</a>
+<a href="https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00" target="_blank" rel="noopener noreferrer" data-xgo-payment-provider="stripe" title="Subscribe safely on Stripe — A$20/month" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#635bff;color:#fff;font-weight:800;cursor:pointer;opacity:1;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;box-sizing:border-box" aria-label="💳 Subscribe with Stripe — A$20/month (opens in a new tab)">💳 Subscribe with Stripe — A$20/month</a>
 <button type="button" disabled aria-disabled="true" data-xgo-payment-provider="paypal" title="PayPal subscription checkout is being set up" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#ffc439;color:#111;font-weight:800;cursor:not-allowed;opacity:.75">🅿️ Subscribe with PayPal — A$20/month</button>
 </div>
 <p style="margin:10px 0 0;font-size:13px;line-height:1.45;color:#cfe3ff">Subscription only — software package + app included in the A$20/month subscription. Stripe checkout is live — tap Subscribe with Stripe to pay safely on Stripe. PayPal checkout is still being set up, so that button is not live yet and takes no payment. Pay only on Stripe checkout (or PayPal once live) — never by bank transfer, gift card or code — and cancel any time with Stripe or PayPal. No card details are entered in this app.</p>
@@ -122,7 +190,17 @@
       9 Bridge Chase &nbsp;·&nbsp; 10 Final Stand at the Mansions
     </div>
     <p>Walk: left thumbstick / <kbd>WASD</kbd> &nbsp;·&nbsp; Shoot: red button / <kbd>Space</kbd><br>Enter car: ENTER VEHICLE / <kbd>E</kbd> &nbsp;·&nbsp; Reload: <kbd>R</kbd></p>
-    <button class="bigBtn" id="btnStart" type="button">▶ START GAME</button>
+    
+<div class="cl-sub">Original coastal-city adventure · Cole Mercer · 10 missions</div>
+<nav class="cl-menu" aria-label="Coastal Legends menu">
+<button type="button" id="clStart">▶ Start Play</button>
+<button type="button" data-cl="clMissions">★ Missions</button>
+<button type="button" data-cl="clHow">? How to Play</button>
+<button type="button" data-cl="clOptions">⚙ Options</button>
+<button type="button" data-cl="clSettings">🎛 Settings</button>
+<button type="button" data-cl="clAbout">ℹ About &amp; Premium</button>
+</nav>
+<button class="bigBtn" id="btnStart" type="button" style="display:none">▶ START GAME</button>
     <p style="font-size:11px;opacity:.75">Original code-drawn art. Demo game — in-game coins only, no real money. Not affiliated with Rockstar Games or GTA.</p>
   </div>
 
@@ -131,7 +209,7 @@
     <p id="endText"></p>
     <button class="bigBtn" id="btnAgain" type="button">↻ PLAY AGAIN</button>
   </div>
-</div>
+</main>
 
 <script>
 "use strict";
@@ -319,7 +397,8 @@ function enterExitCar(){
 }
 
 // ---------- Update loop ----------
-let lastT=0;
+let lastT=0, loopRunning=false;
+function startLoop(){if(loopRunning)return;loopRunning=true;requestAnimationFrame(step);}
 function step(ts){
   requestAnimationFrame(step);
   if(!S.started || S.over) return;
@@ -537,31 +616,33 @@ function stickEnd(){ S.stick.x=0; S.stick.y=0; S.stick.active=false; knob.style.
 stickEl.addEventListener("pointerup", stickEnd); stickEl.addEventListener("pointercancel", stickEnd);
 function holdBtn(el, on, off){
   el.addEventListener("pointerdown", e=>{ e.preventDefault(); on(); });
-  el.addEventListener("pointerup", ()=>off&&off()); el.addEventListener("pointerleave", ()=>off&&off());
+  el.addEventListener("pointerup", ()=>off&&off()); el.addEventListener("pointerleave", ()=>off&&off()); el.addEventListener("pointercancel", ()=>off&&off());
 }
 holdBtn($("btnShoot"), ()=>{ S.shooting=true; shoot(); }, ()=>{ S.shooting=false; });
 holdBtn($("btnEnter"), ()=>enterExitCar());
 holdBtn($("btnReload"), ()=>reload());
 holdBtn($("btnAct"), ()=>{ const c=nearestCar(70); if(c) enterExitCar(); else toast("Nothing to interact with here"); });
 window.addEventListener("keydown", e=>{
+  if(e.metaKey||e.ctrlKey||e.altKey)return; /* browser shortcuts (Ctrl+R, Alt+Arrow) stay the browser's */
   S.keys[e.code]=true;
-  if(e.code==="Space"){ e.preventDefault(); S.shooting=true; shoot(); }
-  if(e.code==="KeyE") enterExitCar();
-  if(e.code==="KeyR") reload();
+  if(e.code==="Space"){ e.preventDefault(); S.shooting=true; if(!e.repeat)shoot(); }
+  if(e.code==="KeyE"&&!e.repeat) enterExitCar(); /* holding E must not flicker in/out of the car */
+  if(e.code==="KeyR"&&!e.repeat) reload();
 });
 window.addEventListener("keyup", e=>{ S.keys[e.code]=false; if(e.code==="Space") S.shooting=false; });
+window.addEventListener("blur", ()=>{ S.keys={}; S.shooting=false; stickEnd(); });
 $("btnStart").addEventListener("click", ()=>{
   $("startScreen").style.display="none";
   S.started=true; S.over=false; lastT=performance.now();
   initWorld(); setObjective(); updateHUD();
   toast("Mission 1/10 — Beachfront Pickup: "+mission().brief, 3200);
-  requestAnimationFrame(step);
+  startLoop();
 });
 $("btnAgain").addEventListener("click", ()=>{
   $("endScreen").style.display="none";
   S.missionIdx=0; S.player={ x:180, y:360, angle:-Math.PI/2, speed:0, health:100, armor:50, money:0, ammo:12, reserve:48, weapon:"Pistol", inCar:null, alive:true };
   S.wanted=0; S.started=true; S.over=false; lastT=performance.now();
-  initWorld(); setObjective(); updateHUD(); requestAnimationFrame(step);
+  initWorld(); setObjective(); updateHUD(); startLoop();
 });
 // Expose for automated tests (no gameplay change)
 window.__COASTAL__ = { MISSIONS, DISTRICTS, S, mission, enterExitCar, shoot, reload, completeMission, spawnMissionContent };
@@ -572,8 +653,114 @@ updateHUD(); setObjective();
 </script>
 
 <!-- xgo-new-specs-v1000 -->
-<style>.xgo-rail{position:fixed;left:0;top:0;bottom:0;width:52px;background:#0b1220;border-right:1px solid #1e3a5f;display:flex;flex-direction:column;gap:8px;padding:10px 6px;overflow-y:auto;z-index:9999;box-sizing:border-box}.xgo-rail button{background:#12233d;color:#dbeafe;border:1px solid #2563eb;border-radius:10px;padding:9px 2px;font-size:15px;cursor:pointer}.xgo-rail button:focus{outline:2px solid #38bdf8}body{padding-left:58px!important;box-sizing:border-box}img,video{max-width:100%}@media(max-width:480px){.xgo-rail{width:46px}body{padding-left:52px!important}}</style>
-<nav class="xgo-rail" aria-label="Xgo navigation"><button type="button" title="Top" onclick="window.scrollTo({top:0,behavior:'smooth'})">⌂</button><button type="button" title="New specifications" onclick="document.getElementById('xgo-specs').scrollIntoView({behavior:'smooth'})">★</button><button type="button" title="Honest limits" onclick="document.getElementById('xgo-limits').scrollIntoView({behavior:'smooth'})">ⓘ</button><button type="button" title="Bottom" onclick="window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'})">↓</button></nav>
+<style>.xgo-rail{position:fixed;left:0;top:0;bottom:0;width:52px;background:#0b1220;border-right:1px solid #1e3a5f;display:flex;flex-direction:column;gap:8px;padding:10px 6px;overflow-y:auto;z-index:9999;box-sizing:border-box}.xgo-rail button{background:#12233d;color:#dbeafe;border:1px solid #2563eb;border-radius:10px;padding:9px 2px;font-size:15px;cursor:pointer}.xgo-rail button:focus{outline:2px solid #38bdf8}body{padding-left:58px!important;box-sizing:border-box}img,video{max-width:100%}@media(max-width:480px){.xgo-rail{width:46px}body{padding-left:52px!important}}
+/* Xgo accessibility v1000.0: stop phone browsers inflating text, and keep controls visible in forced-colours (Windows high contrast) mode */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (forced-colors:active){
+*{box-shadow:none!important;text-shadow:none!important}
+button,input,select,textarea{border:1px solid ButtonText}
+a,button,input,select,textarea,summary{forced-color-adjust:auto}
+:focus-visible{outline:3px solid Highlight!important;outline-offset:2px}
+}
+
+/* xgo long-word wrap standard (31 Dec 2026): long unbroken words such as web addresses wrap inside the phone screen instead of pushing past its edge */
+p,li,dd,dt,figcaption,blockquote,summary,label,h1,h2,h3{overflow-wrap:anywhere}
+
+/* xgo control tap-selection standard (31 Dec 2026): repeated or long taps on controls must not select the label or pop the phone long-press callout; links, labels and fields stay selectable for copying */
+button,summary,[role="button"]{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+
+/* xgo control font standard (31 Dec 2026): controls use the page font instead of the browser default UI font; zero specificity so deliberate control fonts still win, and font-size/weight are untouched */
+:where(button,input,select,textarea){font-family:inherit}
+
+/* xgo disabled control standard (31 Dec 2026): a disabled control looks disabled — dimmed, not-allowed cursor; low specificity so a deliberate package disabled style (.btn:disabled etc.) still wins, but it beats the generic button cursor:pointer */
+button:disabled,input:disabled,select:disabled,textarea:disabled{opacity:.55;cursor:not-allowed}
+
+/* xgo interactive cursor standard (31 Dec 2026): dropdowns, tick boxes, sliders, file/colour pickers, summaries and their labels show a pointer like buttons do; zero specificity so a deliberate package cursor style still wins and the disabled-control rule still shows not-allowed */
+:where(select,summary,label[for],input[type=checkbox],input[type=radio],input[type=range],input[type=file],input[type=color]){cursor:pointer}
+
+/* xgo tabular numbers standard (31 Dec 2026): digits keep a steady width so timers, scores, counts and prices do not jitter sideways as values change; appended last so it also covers pages whose body font shorthand would reset it, while a deliberate package number style still wins */
+body,input,select,textarea,button{font-variant-numeric:tabular-nums}
+
+/* xgo heading wrap standard (31 Dec 2026): headings balance their lines instead of leaving one orphan word, and paragraphs/list items avoid a short ragged last line; appended last, a deliberate package wrap style still wins, and older browsers ignore it */
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+
+/* xgo print colour standard (31 Dec 2026): printed plans keep their badge, highlight and check-box colours instead of the browser dropping them; page backgrounds stay white per the print rules above, older browsers ignore it */
+@media print{.badge,mark,kbd,input[type=checkbox],input[type=radio]{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* xgo hyphenation standard (1 Jan 2027): long words hyphenate properly in narrow phone columns instead of breaking mid-word with no hyphen */
+p,li,dd,dt,figcaption,blockquote,summary,label{overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}
+h1,h2,h3{overflow-wrap:anywhere}
+
+/* xgo responsive image standard (1 Jan 2027): pictures and video fit their card, keep their aspect ratio and sit without a baseline gap underneath */
+:where(img,video){max-width:100%;height:auto;vertical-align:middle}
+
+/* xgo readable text standard (1 Jan 2027): fine print keeps a readable 12px floor instead of shrinking inside small footer text, and a long dropdown choice ends with an ellipsis instead of clipping hard at the field edge */
+:where(small){font-size:max(.85em,12px)}
+:where(select){text-overflow:ellipsis}
+
+/* xgo picture drag standard (1 Jan 2027): pictures behave like app pictures -- a long press does not pop the phone save/share callout, dragging does not start a ghost image, and pictures do not take a selection highlight; links, labels and fields stay selectable */
+:where(img){-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+
+/* xgo code tab-size standard (1 Jan 2027): a tab in code, plan output or a typed note renders two spaces wide instead of the browser default eight, so indented lines stay readable on a phone instead of scrolling sideways */
+:where(pre,code,textarea){-moz-tab-size:2;tab-size:2}
+
+/* xgo autofill field standard (1 Jan 2027): a browser-filled field keeps the package field colours and font size instead of the browser pale autofill paint, so filled text stays readable in the dark theme */
+:where(input:-webkit-autofill,select:-webkit-autofill,textarea:-webkit-autofill){-webkit-text-fill-color:currentColor;caret-color:currentColor;font-size:inherit;transition:background-color 9999s ease-in-out 0s}
+:where(input:autofill,select:autofill,textarea:autofill){-webkit-text-fill-color:currentColor;caret-color:currentColor;font-size:inherit;transition:background-color 9999s ease-in-out 0s}
+
+/* xgo native field button standard (1 Jan 2027): the browser own search clear cross, number step arrows and date/time picker icon are clearer, larger tap targets instead of small faint defaults on dark fields; the cross is drawn with CSS gradients, no image or external URL */
+:where([type=search])::-webkit-search-cancel-button{-webkit-appearance:none;width:1.1em;height:1.1em;cursor:pointer;opacity:.85;background:linear-gradient(45deg,transparent 44%,#94a3b8 44% 56%,transparent 56%)center/72% 72% no-repeat,linear-gradient(-45deg,transparent 44%,#94a3b8 44% 56%,transparent 56%)center/72% 72% no-repeat}
+:where([type=number])::-webkit-inner-spin-button,:where([type=number])::-webkit-outer-spin-button{opacity:.65;cursor:pointer}
+:where([type=date],[type=time],[type=datetime-local])::-webkit-calendar-picker-indicator{cursor:pointer;opacity:.85}
+
+/* xgo typography marker standard (1 Jan 2027): body text uses proper kerning, optical sizing, legibility rendering and antialiased smoothing, and list bullets/numbers carry the catalogue accent so lists scan easily */
+:where(body){font-kerning:normal;font-optical-sizing:auto;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+:where(li)::marker{color:#38bdf8}
+
+/* xgo placeholder readability standard (31 Dec 2026): field hint text uses the field text colour at reduced opacity, so examples stay readable on phone screens instead of browser-default grey */
+input::placeholder,textarea::placeholder{color:inherit;opacity:.68}
+
+/* xgo invalid field standard (1 Jan 2027): wrongly filled fields get a red outline after interaction */
+:is(input,select,textarea):user-invalid,:is(input,select,textarea)[aria-invalid="true"]{outline:3px solid #ef4444;outline-offset:1px}
+
+/* xgo field-font standard (31 Dec 2026): text fields at least 16px so iOS Safari does not auto-zoom on focus */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="hidden"]):not([type="color"]),select:not([hidden]),textarea:not([hidden]){font-size:max(16px,1em)}
+</style>
+<nav class="xgo-rail" aria-label="Xgo navigation"><button type="button" title="Top" onclick="window.scrollTo({top:0,behavior:(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth')})" aria-label="Top">⌂</button><button type="button" title="New specifications" onclick="document.getElementById('xgo-specs').scrollIntoView({behavior:(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth')})" aria-label="New specifications">★</button><button type="button" title="Honest limits" onclick="document.getElementById('xgo-limits').scrollIntoView({behavior:(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth')})" aria-label="Honest limits">ⓘ</button><button type="button" title="Bottom" onclick="window.scrollTo({top:document.body.scrollHeight,behavior:(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth')})" aria-label="Bottom">↓</button></nav>
 <section id="xgo-specs" style="margin:24px auto;max-width:860px;padding:18px;border:1px solid #2563eb;border-radius:14px;background:#0b1220;color:#e5eefc;font-family:system-ui"><h2>Xgo v1000.0 — New Specifications</h2><p>Phone-first, dark terminal, left icon rail, everything in line. Local/offline-first where relevant: your data stays on your device unless this app clearly links out to an official service.</p><h3 id="xgo-limits">Honest limits</h3><p>Demo/starter tool. It does not claim live tracking, real-money trading, real carriers, audited security, or replacing professional advice. Check important decisions with a qualified professional / official source.</p><p>© Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.</p></section>
-<footer class="xgo-footer"><p>© 2026 Xgo — All Rights Reserved. Original Xgo demo/starter, honest limits shown above. Ask first for permission to copy or change this package: pull request only, and only moelzy merges. Version v1000.0.</p><p><a href="#top">Back to top</a></p></footer></body>
+<footer class="xgo-footer"><p>© 2026–2027 Xgo — All Rights Reserved. Original Xgo demo/starter, honest limits shown above. Ask first for permission to copy or change this package: pull request only, and only moelzy merges. Version v1000.0.</p><p><a href="#top">Back to top</a></p></footer>
+<script>/* xgo-offline-shell 1 Jan 2027: offline app shell (sw.js) so this package still opens with no reception after a first visit on the live HTTPS link; nothing typed is stored. */if("serviceWorker" in navigator&&/^https?:$/.test(location.protocol)){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(function(reg){var last=Date.now();document.addEventListener("visibilitychange",function(){if(document.visibilityState!=="visible"||Date.now()-last<900000)return;last=Date.now();var u=reg.update&&reg.update();if(u&&u.catch)u.catch(function(){});});}).catch(function(){});});}</script>
+
+<section class="cl-page" id="clMissions"><button class="cl-back" type="button">← Front screen</button><h2>Missions</h2><p>Ten-mission run across Luxury Beach, Ocean Drive, Downtown, the Harbor, the Airport and the Mansions. Follow the gold marker.</p><div id="clMissionSlot"></div></section>
+<section class="cl-page" id="clHow"><button class="cl-back" type="button">← Front screen</button><h2>How to Play</h2><ul><li><b>Move:</b> left thumbstick or WASD / arrow keys.</li><li><b>Shoot:</b> red SHOOT button or Space.</li><li><b>Enter / leave car:</b> ENTER VEHICLE button or E.</li><li><b>Reload:</b> RELOAD button or R. <b>Act:</b> ACT button.</li><li>Follow the gold marker and objective at the top. Pick up parcels, cash and health.</li><li>Stars show wanted level — lay low to cool down.</li></ul></section>
+<section class="cl-page" id="clOptions"><button class="cl-back" type="button">← Front screen</button><h2>Options</h2>
+<div class="cl-row"><span>Objective help</span><button type="button" id="clOptObjective">On</button></div>
+<div class="cl-row"><span>Wanted stars</span><button type="button" id="clOptStars">On</button></div>
+<p>Choices save on this phone only.</p></section>
+<section class="cl-page" id="clSettings"><button class="cl-back" type="button">← Front screen</button><h2>Settings</h2>
+<div class="cl-row"><span>Minimap</span><button type="button" id="clSetMap">On</button></div>
+<div class="cl-row"><span>Big buttons</span><button type="button" id="clSetBig">Off</button></div>
+<div class="cl-row"><span>Full screen</span><button type="button" id="clSetFull">Open</button></div>
+<p>Game fills the whole phone screen in portrait and landscape. No rotation needed.</p></section>
+<section class="cl-page" id="clAbout"><button class="cl-back" type="button">← Front screen</button><h2>About &amp; Premium</h2><p><b>Original coastal-city adventure.</b> You are Cole Mercer — a courier job on the coast turns into a ten-mission run. Original Xgo demo/starter game, in-game coins only, no real money in the game. Cover picture is AI-generated realistic, not a photograph.</p><div id="clAboutSlot"></div></section>
+<script>
+(function(){
+ var ml=document.getElementById('missionList'); if(ml){ml.style.display='block';document.getElementById('clMissionSlot').appendChild(ml);}
+ var sub=document.getElementById('xgo-subscribe'); if(sub)document.getElementById('clAboutSlot').appendChild(sub);
+ var specs=document.getElementById('xgo-specs'); if(specs)document.getElementById('clAboutSlot').appendChild(specs);
+ document.querySelectorAll('[data-cl]').forEach(function(b){b.addEventListener('click',function(){document.getElementById(b.dataset.cl).classList.add('open');});});
+ document.querySelectorAll('.cl-back').forEach(function(b){b.addEventListener('click',function(){b.closest('.cl-page').classList.remove('open');});});
+ document.getElementById('clStart').addEventListener('click',function(){var el=document.documentElement;if(el.requestFullscreen)el.requestFullscreen().catch(function(){});document.getElementById('btnStart').click();});
+ function toggle(id,key,apply){var b=document.getElementById(id),v=localStorage.getItem(key);v=v===null?'On':v;function show(){b.textContent=v;apply(v==='On');}b.addEventListener('click',function(){v=v==='On'?'Off':'On';localStorage.setItem(key,v);show();});show();}
+ toggle('clOptObjective','cl-objective',function(on){document.getElementById('objective').style.display=on?'':'none';});
+ toggle('clOptStars','cl-stars',function(on){document.getElementById('stars').style.display=on?'':'none';});
+ toggle('clSetMap','cl-map',function(on){document.getElementById('minimap').style.display=on?'':'none';});
+ var big=document.getElementById('clSetBig');var bv=localStorage.getItem('cl-big')||'Off';
+ function showBig(){big.textContent=bv;document.body.classList.toggle('cl-big',bv==='On');}
+ big.addEventListener('click',function(){bv=bv==='On'?'Off':'On';localStorage.setItem('cl-big',bv);showBig();});showBig();
+ document.getElementById('clSetFull').addEventListener('click',function(){var el=document.documentElement;if(document.fullscreenElement)document.exitFullscreen();else if(el.requestFullscreen)el.requestFullscreen().catch(function(){});});
+})();
+</script>
+</body>
 </html>
