@@ -7,3 +7,6 @@ ok(/moelzy merges/i.test(h),'permission rules');ok(!/lorem ipsum/i.test(h),'no p
 const r=fs.existsSync(path.join(__dirname,'README.md'))?fs.readFileSync(path.join(__dirname,'README.md'),'utf8'):'';
 ok(r.includes('New specifications v1000.0'),'readme specs');ok(/ask first/i.test(r),'readme ask-first');
 console.log(`\n${pass}/${pass+fail} tests passed`);process.exit(fail?1:0);
+
+// regression: buyer copy must not name a specific person's exact phone model
+{const _pdFs=require('fs'),_pdPath=require('path');for(const _f of _pdFs.readdirSync(__dirname).filter(f=>f.endsWith('.html')||f.endsWith('.md'))){const _h=_pdFs.readFileSync(_pdPath.join(__dirname,_f),'utf8');if(new RegExp('Galaxy A'+'17|SM-A'+'176B').test(_h))throw new Error('exact phone model in buyer copy: '+_f);}}

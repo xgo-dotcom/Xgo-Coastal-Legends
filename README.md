@@ -60,7 +60,7 @@ Each mission pays $200 on completion, plus money picked up along the way.
 
 ## Phone-first layout
 
-Designed for a 375 px-wide phone (Galaxy A17 5G size): thumbstick bottom-left, face buttons bottom-right with no overlap, slim HUD, small 56 px minimap, safe-area padding, no horizontal scrolling. Works with touch or keyboard, portrait or landscape.
+Designed for a 375 px-wide phone: thumbstick bottom-left, face buttons bottom-right with no overlap, slim HUD, small 56 px minimap, safe-area padding, no horizontal scrolling. Works with touch or keyboard, portrait or landscape.
 
 ## Honest limits
 

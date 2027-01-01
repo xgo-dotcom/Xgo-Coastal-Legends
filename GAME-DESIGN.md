@@ -8,7 +8,7 @@
 
 **Camera & HUD:** third-person chase camera, protagonist visible from behind. Slim HUD: small minimap (56 px on phones) top-right, health and armor bars, ammo counter, money counter, wanted stars 1–5, mission objective line, GPS route marker (dashed gold line), weapon icon, interaction icons, vehicle speed in km/h while driving.
 
-**Systems:** walk/run thumbstick, drive vehicles (enter/exit), traffic and pedestrian NPCs, police wanted system (stars rise on crimes, fall when laying low), combat with ammo and reload, health/ammo/money pickups, destructible crates/barriers. Phone-first: thumbstick + face buttons, no overlap, works at 375 px (Galaxy A17 5G), no horizontal scroll, safe-area padding.
+**Systems:** walk/run thumbstick, drive vehicles (enter/exit), traffic and pedestrian NPCs, police wanted system (stars rise on crimes, fall when laying low), combat with ammo and reload, health/ammo/money pickups, destructible crates/barriers. Phone-first: thumbstick + face buttons, no overlap, works at 375 px, no horizontal scroll, safe-area padding.
 
 **Word-count note:** every Image Prompt and Video Prompt below is 250+ words; every Voice Over is 50–80 words. The word count is stated after each prompt and was counted from the final text.
 
